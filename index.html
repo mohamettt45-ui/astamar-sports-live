@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ASTAMAR — Sports World</title>
+<style>
+:root{--bg:#08111f;--panel:#101d30;--panel2:#14243a;--line:#243750;--text:#eef5ff;--muted:#91a4bd;--green:#39df9a;--blue:#4da3ff;--red:#ff6378;--gold:#ffc968}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(circle at 80% -10%,#17365a 0,transparent 34%),var(--bg);color:var(--text);font:15px/1.5 Inter,system-ui,Arial,sans-serif}button,input,select{font:inherit}button{cursor:pointer;border:0}.top{height:70px;display:flex;align-items:center;justify-content:space-between;padding:0 5%;border-bottom:1px solid var(--line);background:#08111feF;position:sticky;top:0;z-index:5;backdrop-filter:blur(12px)}.brand{font-weight:900;font-size:24px;letter-spacing:1.5px}.brand span{color:var(--green)}.topright{display:flex;gap:10px;align-items:center}.pill{border:1px solid var(--line);background:var(--panel);color:var(--text);padding:9px 13px;border-radius:11px}.livepill{color:var(--green);font-size:12px;font-weight:800}.layout{display:grid;grid-template-columns:225px minmax(0,1fr);max-width:1440px;margin:auto;min-height:calc(100vh - 70px)}aside{border-right:1px solid var(--line);padding:24px 14px}.navlabel{color:#6f849f;font-size:11px;font-weight:800;letter-spacing:1.4px;padding:12px}.nav{width:100%;text-align:left;background:transparent;color:var(--muted);padding:12px;border-radius:10px;margin:3px 0}.nav:hover,.nav.active{background:#18314a;color:white}.nav.active{box-shadow:inset 3px 0 var(--green)}main{padding:28px 3.5%;min-width:0}.hero{display:flex;justify-content:space-between;align-items:center;gap:20px;margin-bottom:24px}.eyebrow{color:var(--green);font-size:12px;font-weight:800;letter-spacing:1.7px}.hero h1{font-size:clamp(27px,4vw,39px);margin:5px 0}.muted{color:var(--muted)}.search{background:var(--panel);border:1px solid var(--line);padding:12px 15px;border-radius:12px;color:white;width:min(280px,100%)}.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:13px;margin:20px 0}.stat,.card{background:linear-gradient(145deg,var(--panel),#0d1929);border:1px solid var(--line);border-radius:16px;padding:17px}.stat small{color:var(--muted)}.stat strong{display:block;font-size:25px;margin-top:5px}.sectionhead{display:flex;align-items:center;justify-content:space-between;margin:27px 0 13px}.sectionhead h2{font-size:19px;margin:0}.tabs{display:flex;gap:7px;flex-wrap:wrap}.tab{background:var(--panel);border:1px solid var(--line);color:var(--muted);padding:8px 12px;border-radius:9px}.tab.active{background:#183b38;border-color:#26795e;color:var(--green)}.matches{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.match{background:var(--panel);border:1px solid var(--line);border-radius:15px;padding:16px}.matchtop{display:flex;justify-content:space-between;color:var(--muted);font-size:12px;margin-bottom:14px}.teams{display:grid;grid-template-columns:1fr auto;gap:8px;align-items:center}.team{display:flex;align-items:center;gap:9px;margin:7px 0}.crest{width:30px;height:30px;border-radius:50%;display:grid;place-items:center;background:#203a55;font-size:12px;font-weight:900}.score{font-weight:900;font-size:19px;text-align:right}.matchbottom{display:flex;justify-content:space-between;align-items:center;border-top:1px solid var(--line);margin-top:13px;padding-top:12px}.smallbtn{background:#1c3a50;color:#cfe7ff;padding:7px 10px;border-radius:8px;font-size:12px}.tag{font-size:11px;color:var(--green);font-weight:800}.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}.league,.teamcard,.news{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:15px}.league strong{display:block;margin:5px 0}.league span{font-size:12px;color:var(--muted)}.tablewrap{overflow:auto;background:var(--panel);border:1px solid var(--line);border-radius:14px}table{width:100%;border-collapse:collapse;min-width:480px}th,td{text-align:left;padding:13px 15px;border-bottom:1px solid var(--line)}th{color:var(--muted);font-size:12px}td{font-size:14px}.newsgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}.news .emoji{font-size:28px}.news h3{font-size:15px}.api-empty{grid-column:1/-1;background:var(--panel);border:1px dashed var(--line);border-radius:14px;padding:18px;color:var(--muted)}.notice{background:#152c36;border:1px solid #285b54;color:#b9f4dd;padding:13px;border-radius:12px;margin:16px 0;font-size:13px}.hidden{display:none!important}.modal{position:fixed;inset:0;background:#0009;display:none;place-items:center;padding:20px;z-index:10}.modal.show{display:grid}.modalbox{background:var(--panel);border:1px solid var(--line);border-radius:17px;padding:22px;width:min(500px,100%)}.modalbox input,.modalbox select{width:100%;padding:11px;margin:7px 0 14px;background:#091525;border:1px solid var(--line);color:white;border-radius:9px}.primary{background:var(--green);color:#062016;font-weight:900;padding:10px 15px;border-radius:9px}.footer{color:#70849c;text-align:center;padding:28px;font-size:12px}.mobilehead{display:none}
+@media(max-width:850px){.layout{grid-template-columns:1fr}aside{display:flex;overflow:auto;gap:4px;padding:8px;border-right:0;border-bottom:1px solid var(--line);position:sticky;top:70px;background:var(--bg);z-index:4}.navlabel{display:none}.nav{white-space:nowrap;width:auto;padding:9px 12px}.stats{grid-template-columns:repeat(2,1fr)}.matches{grid-template-columns:1fr}.grid3,.newsgrid{grid-template-columns:repeat(2,1fr)}main{padding:22px 16px}}
+@media(max-width:520px){.top{padding:0 15px}.brand{font-size:20px}.topright .pill{padding:7px}.hero{display:block}.search{margin-top:12px;width:100%}.grid3,.newsgrid{grid-template-columns:1fr}.stats{gap:8px}.stat{padding:13px}.stat strong{font-size:21px}}
+</style></head>
+<body>
+<header class="top"><div class="brand">ASTA<span>MAR</span></div><div class="topright"><span class="livepill">● SPORTS WORLD</span><button class="pill" id="langBtn">EN / SO</button></div></header>
+<div class="layout">
+<aside>
+<div class="navlabel">MAIN MENU</div>
+<button class="nav active" data-page="home">⌂ &nbsp; Overview</button>
+<button class="nav" data-page="live">◉ &nbsp; Live Matches</button>
+<button class="nav" data-page="fixtures">▦ &nbsp; Fixtures</button>
+<button class="nav" data-page="leagues">🏆 &nbsp; Leagues</button>
+<button class="nav" data-page="standings">☷ &nbsp; Standings</button>
+<button class="nav" data-page="teams">⚽ &nbsp; Teams & Players</button>
+<button class="nav" data-page="news">▤ &nbsp; Sports News</button>
+<button class="nav" data-page="highlights">▶ &nbsp; Highlights</button>
+<button class="nav" data-page="favorites">☆ &nbsp; Favorites</button>
+<button class="nav" data-page="admin">⚙ &nbsp; Admin demo</button>
+</aside>
+<main>
+<section class="hero"><div><div class="eyebrow">THE WORLD OF SPORTS</div><h1 id="heading">Every match. Every moment.</h1><div class="muted" id="subheading">Your home for scores, fixtures, teams and sports updates.</div></div><input class="search" id="search" placeholder="Search teams, leagues..."></section>
+<div class="notice" id="apiNotice">ASTAMAR wuxuu isku dayayaa inuu xogta ciyaaraha ka soo qaado API-Football...</div>
+<div id="home" class="page">
+<div class="stats"><div class="stat"><small>Matches today</small><strong>12</strong></div><div class="stat"><small>Live now</small><strong style="color:var(--green)">04</strong></div><div class="stat"><small>Leagues covered</small><strong>35+</strong></div><div class="stat"><small>Sports</small><strong>10+</strong></div></div>
+<div class="sectionhead"><h2>Featured matches</h2><button class="smallbtn" onclick="showPage('live')">View all →</button></div><div class="matches" id="homeMatches"></div>
+<div class="sectionhead"><h2>Popular competitions</h2><button class="smallbtn" onclick="showPage('leagues')">All leagues →</button></div><div class="grid3" id="homeLeagues"></div>
+</div>
+<div id="live" class="page hidden"><div class="sectionhead"><h2>Live match centre</h2><span class="tag" id="liveFeedLabel">● API FEED</span></div><div class="matches" id="liveMatches"></div></div>
+<div id="fixtures" class="page hidden"><div class="sectionhead"><h2>Upcoming fixtures</h2><span class="muted" id="fixtureFeedLabel">API schedule</span></div><div class="matches" id="fixtureMatches"></div></div>
+<div id="leagues" class="page hidden"><div class="sectionhead"><h2>Explore leagues</h2></div><div class="grid3" id="leagueList"></div></div>
+<div id="standings" class="page hidden"><div class="sectionhead"><h2>Premier League standings</h2><span class="muted" id="standingsFeedLabel">API table</span></div><div class="tablewrap"><table><thead><tr><th>#</th><th>Club</th><th>MP</th><th>W</th><th>D</th><th>L</th><th>Pts</th></tr></thead><tbody id="standingsRows"></tbody></table></div></div>
+<div id="teams" class="page hidden"><div class="sectionhead"><h2>Teams & players</h2></div><div class="grid3" id="teamList"></div></div>
+<div id="news" class="page hidden"><div class="sectionhead"><h2>Latest sports news</h2></div><div class="newsgrid"><article class="news"><div class="emoji">⚽</div><h3>Transfer centre</h3><p class="muted">Follow confirmed transfers and club announcements from trusted sports publishers.</p></article><article class="news"><div class="emoji">🏀</div><h3>Basketball updates</h3><p class="muted">League stories, team updates and player performances.</p></article><article class="news"><div class="emoji">🎾</div><h3>Tennis headlines</h3><p class="muted">Tournament news, draws and match reports.</p></article></div></div>
+<div id="highlights" class="page hidden"><div class="sectionhead"><h2>Highlights & video</h2></div><div class="notice">Add highlight videos from official league, club or broadcaster channels. ASTAMAR does not host or rebroadcast copyrighted live streams.</div><div class="grid3"><div class="league">▶<strong>Football highlights</strong><span>Official video sources</span></div><div class="league">▶<strong>Basketball highlights</strong><span>Official video sources</span></div><div class="league">▶<strong>Tennis highlights</strong><span>Official video sources</span></div></div></div>
+<div id="favorites" class="page hidden"><div class="sectionhead"><h2>Your favorite teams</h2><span class="muted">Saved on this device</span></div><div id="favoriteList" class="grid3"></div></div>
+<div id="admin" class="page hidden"><div class="sectionhead"><h2>Admin dashboard (local demo)</h2></div><div class="stats"><div class="stat"><small>Sample teams</small><strong>6</strong></div><div class="stat"><small>Sample leagues</small><strong>6</strong></div><div class="stat"><small>Data mode</small><strong id="dataMode">Connecting</strong></div><div class="stat"><small>API status</small><strong id="apiStatus" style="color:var(--gold)">Checking</strong></div></div><div class="card"><h3>Manage featured team</h3><p class="muted">Add a team to your local favorites list.</p><input id="teamInput" class="search" placeholder="Enter team name"><button class="primary" onclick="addTeam()">Add team</button><p class="muted" id="adminMsg"></p></div><div class="card" style="margin-top:13px"><h3>Production setup checklist</h3><p>1. Connect a licensed sports API for scores and fixtures.</p><p>2. Configure a secure backend for admin accounts.</p><p>3. Add official broadcaster links by country and competition.</p><p>4. Publish privacy, terms and contact pages.</p></div></div>
+<div class="footer">© 2026 ASTAMAR Sports World · Live football data supplied by API-Football when connected.</div>
+</main></div>
+<div class="modal" id="detailModal"><div class="modalbox"><div style="display:flex;justify-content:space-between"><h2 id="modalTitle">Match details</h2><button class="smallbtn" onclick="closeModal()">✕</button></div><p id="modalText" class="muted"></p><div class="notice">For live viewing, use an authorized broadcaster in your region.</div><button class="primary" onclick="closeModal()">Close</button></div></div>
+<script>
+const matches=[
+{league:"Premier League",time:"LIVE · 62′",home:"Arsenal",away:"Chelsea",hs:2,as:1,live:true},
+{league:"La Liga",time:"LIVE · 38′",home:"Real Madrid",away:"Barcelona",hs:1,as:1,live:true},
+{league:"Serie A",time:"LIVE · 71′",home:"Inter Milan",away:"AC Milan",hs:2,as:0,live:true},
+{league:"Champions League",time:"LIVE · 25′",home:"Bayern Munich",away:"PSG",hs:0,as:1,live:true},
+{league:"Premier League",time:"Tomorrow · 17:30",home:"Liverpool",away:"Manchester City",hs:"—",as:"—",live:false},
+{league:"Bundesliga",time:"Tomorrow · 19:00",home:"Dortmund",away:"Leverkusen",hs:"—",as:"—",live:false},
+{league:"Ligue 1",time:"Sun · 20:00",home:"Marseille",away:"Monaco",hs:"—",as:"—",live:false},
+{league:"NBA",time:"Sun · 02:30",home:"Lakers",away:"Warriors",hs:"—",as:"—",live:false}
+];
+const leagues=[["🏴","Premier League","England"],["🇪🇸","La Liga","Spain"],["🇮🇹","Serie A","Italy"],["🇩🇪","Bundesliga","Germany"],["⭐","UEFA Champions League","Europe"],["🇫🇷","Ligue 1","France"],["🏀","NBA","Basketball"],["🎾","ATP Tour","Tennis"],["🏏","ICC Cricket","Cricket"]];
+const teams=["Arsenal","Chelsea","Liverpool","Manchester City","Real Madrid","Barcelona","Bayern Munich","Paris Saint-Germain","Inter Milan"];
+let favorites=JSON.parse(localStorage.getItem("astamar_favs")||'["Arsenal","Real Madrid"]');
+function esc(s){return String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]))}
+function matchCard(m){return `<div class="match"><div class="matchtop"><span>${m.league}</span><span class="${m.live?'tag':''}">${m.live?'● ':''}${m.time}</span></div><div class="teams"><div><div class="team"><span class="crest">${m.home.slice(0,2).toUpperCase()}</span>${m.home}</div><div class="team"><span class="crest">${m.away.slice(0,2).toUpperCase()}</span>${m.away}</div></div><div class="score">${m.hs}<br>${m.as}</div></div><div class="matchbottom"><span class="muted">${m.live?'In progress':'Scheduled'}</span><button class="smallbtn" onclick='details(${JSON.stringify(m).replace(/'/g,"&#39;")})'>Match centre ↗</button></div></div>`}
+function leagueCard(l){return `<div class="league"><div style="font-size:24px">${l[0]}</div><strong>${l[1]}</strong><span>${l[2]}</span></div>`}
+document.getElementById("homeMatches").innerHTML=matches.slice(0,4).map(matchCard).join("");
+document.getElementById("liveMatches").innerHTML=matches.filter(m=>m.live).map(matchCard).join("");
+document.getElementById("fixtureMatches").innerHTML=matches.filter(m=>!m.live).map(matchCard).join("");
+document.getElementById("homeLeagues").innerHTML=leagues.slice(0,3).map(leagueCard).join("");
+document.getElementById("leagueList").innerHTML=leagues.map(leagueCard).join("");
+document.getElementById("teamList").innerHTML=teams.map(t=>`<div class="teamcard"><div class="team"><span class="crest">${t.slice(0,2).toUpperCase()}</span><strong>${t}</strong></div><button class="smallbtn" onclick="toggleFav('${t.replace(/'/g,"\\'")}')">${favorites.includes(t)?'★ Saved':'☆ Add favorite'}</button></div>`).join("");
+const rows=[["1","Arsenal",28,20,5,3,65],["2","Liverpool",28,19,7,2,64],["3","Man City",28,19,6,3,63],["4","Aston Villa",28,17,4,7,55],["5","Tottenham",27,15,5,7,50],["6","Man United",28,15,2,11,47]];
+document.getElementById("standingsRows").innerHTML=rows.map(r=>`<tr>${r.map(x=>`<td>${x}</td>`).join("")}</tr>`).join("");
+function showPage(id){document.querySelectorAll(".page").forEach(p=>p.classList.add("hidden"));document.getElementById(id).classList.remove("hidden");document.querySelectorAll(".nav").forEach(b=>b.classList.toggle("active",b.dataset.page===id));let titles={home:"Every match. Every moment.",live:"Live match centre",fixtures:"Upcoming fixtures",leagues:"Explore competitions",standings:"League standings",teams:"Teams & players",news:"Sports news",highlights:"Highlights",favorites:"Your favorites",admin:"Admin dashboard"};document.getElementById("heading").textContent=titles[id]||"ASTAMAR";document.getElementById("subheading").textContent=id==="admin"?"Manage your local demo and plan your data connection.":"Stay connected to the sports you love."}
+document.querySelectorAll(".nav").forEach(b=>b.addEventListener("click",()=>showPage(b.dataset.page)));
+function details(m){document.getElementById("modalTitle").textContent=m.home+" vs "+m.away;document.getElementById("modalText").textContent=m.league+" · "+m.time+" · "+m.hs+" - "+m.as;document.getElementById("detailModal").classList.add("show")}
+function closeModal(){document.getElementById("detailModal").classList.remove("show")}
+function toggleFav(t){favorites=favorites.includes(t)?favorites.filter(x=>x!==t):[...favorites,t];localStorage.setItem("astamar_favs",JSON.stringify(favorites));renderFav();document.getElementById("teamList").innerHTML=teams.map(t=>`<div class="teamcard"><div class="team"><span class="crest">${t.slice(0,2).toUpperCase()}</span><strong>${t}</strong></div><button class="smallbtn" onclick="toggleFav('${t.replace(/'/g,"\\'")}')">${favorites.includes(t)?'★ Saved':'☆ Add favorite'}</button></div>`).join("")}
+function renderFav(){document.getElementById("favoriteList").innerHTML=favorites.length?favorites.map(t=>`<div class="teamcard"><strong>★ ${esc(t)}</strong><p class="muted">Saved team</p><button class="smallbtn" onclick="toggleFav('${t.replace(/'/g,"\\'")}')">Remove</button></div>`).join(""):"<p class='muted'>No favorites saved yet. Add teams from Teams & Players.</p>"}
+function addTeam(){let v=document.getElementById("teamInput").value.trim();if(!v)return;toggleFav(v);document.getElementById("teamInput").value="";document.getElementById("adminMsg").textContent=v+" saved to favorites on this device."}
+renderFav();
+document.getElementById("search").addEventListener("input",e=>{let q=e.target.value.toLowerCase();document.querySelectorAll(".match,.league,.teamcard,.news").forEach(el=>el.style.display=el.textContent.toLowerCase().includes(q)?"":"none")});
+let somali=false;document.getElementById("langBtn").onclick=()=>{somali=!somali;document.getElementById("heading").textContent=somali?"Ciyaar kasta. Daqiiqad kasta.":"Every match. Every moment.";document.getElementById("subheading").textContent=somali?"La soco natiijooyinka, jadwalka iyo kooxaha aad jeceshahay.":"Your home for scores, fixtures, teams and sports updates.";};
+</script>
+<script>
+/* ASTAMAR live data connector: requests go through a Netlify Function.
+   The API key stays on Netlify and is never exposed in this browser code. */
+(function(){
+  const endpoint = '/.netlify/functions/sports';
+  const notice = document.getElementById('apiNotice');
+  const setStatus = (ok, message) => {
+    if (notice) notice.textContent = message;
+    const s = document.getElementById('apiStatus');
+    const mode = document.getElementById('dataMode');
+    if (s) { s.textContent = ok ? 'Connected' : 'Error'; s.style.color = ok ? 'var(--green)' : 'var(--red)'; }
+    if (mode) mode.textContent = ok ? 'Live API' : 'Unavailable';
+  };
+  const empty = (msg) => `<div class="api-empty">${msg}</div>`;
+  const fmtTime = (dateString) => {
+    try { return new Date(dateString).toLocaleString(undefined,{month:'short',day:'numeric',hour:'2-digit',minute:'2-digit'}); }
+    catch(e) { return dateString || 'Time TBA'; }
+  };
+  const fromFixture = (f) => {
+    const status = f.fixture?.status || {};
+    const short = status.short || 'NS';
+    const isLive = ['1H','2H','HT','ET','P','LIVE','BT'].includes(short);
+    const finished = ['FT','AET','PEN'].includes(short);
+    const clock = status.elapsed ? ` · ${status.elapsed}'` : '';
+    return {
+      league: f.league?.name || 'Football',
+      time: isLive ? `LIVE${clock}` : finished ? 'Full time' : fmtTime(f.fixture?.date),
+      home: f.teams?.home?.name || 'Home',
+      away: f.teams?.away?.name || 'Away',
+      hs: f.goals?.home == null ? '—' : f.goals.home,
+      as: f.goals?.away == null ? '—' : f.goals.away,
+      live: isLive
+    };
+  };
+  async function getData(action){
+    const res = await fetch(`${endpoint}?action=${encodeURIComponent(action)}`, {headers:{'Accept':'application/json'}});
+    let body;
+    try { body = await res.json(); } catch(e) { throw new Error('Function-ku ma soo celin JSON sax ah.'); }
+    if (!res.ok || body.error) throw new Error(body.error || `HTTP ${res.status}`);
+    return body;
+  }
+  function renderMatches(id, list, fallbackText){
+    const el = document.getElementById(id);
+    if (!el) return;
+    el.innerHTML = list.length ? list.map(matchCard).join('') : empty(fallbackText);
+  }
+  async function load(){
+    try {
+      const [liveData, fixtureData] = await Promise.all([getData('live'), getData('fixtures')]);
+      const live = (liveData.response || []).map(fromFixture);
+      const fixtures = (fixtureData.response || []).map(fromFixture);
+      const all = [...live, ...fixtures];
+      renderMatches('liveMatches', live, 'Hadda ma jiraan ciyaaro toos ah oo API-gu soo celiyey.');
+      renderMatches('fixtureMatches', fixtures, 'Ma jiraan jadwal ciyaareed oo la helay.');
+      renderMatches('homeMatches', all.slice(0,4), 'Xog ciyaareed lama helin waqtigan.');
+      const liveCount = live.length;
+      const todayCount = all.length;
+      const statValues = document.querySelectorAll('#home .stats .stat strong');
+      if (statValues[0]) statValues[0].textContent = todayCount;
+      if (statValues[1]) statValues[1].textContent = liveCount;
+      const label = document.getElementById('liveFeedLabel');
+      if (label) label.textContent = '● LIVE API';
+      const flabel = document.getElementById('fixtureFeedLabel');
+      if (flabel) flabel.textContent = 'Upcoming API fixtures';
+      setStatus(true, `API-Football wuu xiran yahay. Waxaa la helay ${liveCount} ciyaarood oo socda iyo ${fixtures.length} jadwal ciyaareed. Xogtu waxay ku xirnaan kartaa qorshaha API-gaaga.`);
+      try {
+        const standingsData = await getData('standings');
+        const groups = standingsData.response?.[0]?.league?.standings || [];
+        const rows = groups[0] || [];
+        const tbody = document.getElementById('standingsRows');
+        if (tbody) tbody.innerHTML = rows.length ? rows.map(item => {
+          const t = item.team || {}, a = item.all || {};
+          return `<tr><td>${item.rank ?? ''}</td><td>${esc(t.name || '')}</td><td>${a.played ?? 0}</td><td>${a.win ?? 0}</td><td>${a.draw ?? 0}</td><td>${a.lose ?? 0}</td><td>${item.points ?? 0}</td></tr>`;
+        }).join('') : `<tr><td colspan="7">Kala-sarrayn lama helin. Hubi in league-ga iyo season-ku xog leeyihiin.</td></tr>`;
+        const sl = document.getElementById('standingsFeedLabel');
+        if (sl) sl.textContent = 'Premier League · API';
+      } catch (standErr) {
+        const tbody = document.getElementById('standingsRows');
+        if (tbody) tbody.innerHTML = `<tr><td colspan="7">${esc(standErr.message)}</td></tr>`;
+        const sl = document.getElementById('standingsFeedLabel');
+        if (sl) sl.textContent = 'API unavailable';
+      }
+    } catch(err) {
+      renderMatches('liveMatches', [], 'Xogta Live lama helin: ' + esc(err.message));
+      renderMatches('fixtureMatches', [], 'Xogta jadwalka lama helin: ' + esc(err.message));
+      renderMatches('homeMatches', [], 'API connection failed: ' + esc(err.message));
+      const tbody = document.getElementById('standingsRows');
+      if (tbody) tbody.innerHTML = `<tr><td colspan="7">${esc(err.message)}</td></tr>`;
+      setStatus(false, 'API xog ma keenin: ' + err.message + '. Hubi in Netlify Function la deploy-gareeyey iyo APISPORTS_KEY la dejiyey.');
+    }
+  }
+  load();
+  // Refresh live fixtures periodically; CDN/function cache limits API usage.
+  setInterval(load, 60000);
+})();
+</script>
+
+</body></html>
